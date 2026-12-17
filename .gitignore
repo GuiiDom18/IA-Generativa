@@ -10,3 +10,4 @@ __pycache__/
 # Arquivos locais / temporários (ajuste se quiser versionar datasets pequenos)
 *.log
 .DS_Store
+''
